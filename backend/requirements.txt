@@ -1,0 +1,6 @@
+flask>=2.3.0
+flask-cors>=3.0.0
+PyJWT>=2.6.0
+pypdf>=3.0.0
+python-docx>=0.8.11
+pymongo>=4.3.0
